@@ -5,6 +5,8 @@ from flask import Flask, request, jsonify
 from openai import OpenAI
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # ── Configuración ─────────────────────────────────────────────────────────────
 load_dotenv()  # Carga variables desde .env en local. En Vercel no hace nada (no hay .env).
 
